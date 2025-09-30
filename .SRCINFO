@@ -1,0 +1,15 @@
+pkgbase = omarchy-styles
+	pkgdesc = Interactive TUI theme installer for omarchy themes
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/vyrx-dev/omarchy-styles
+	arch = any
+	license = MIT
+	depends = gum
+	depends = jq
+	depends = curl
+	depends = bash
+	source = omarchy-styles.sh
+	sha256sums = SKIP
+
+pkgname = omarchy-styles
