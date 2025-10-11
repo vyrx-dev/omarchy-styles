@@ -1,13 +1,13 @@
-# Maintainer: Your Name <your-email@example.com>
+# Maintainer: vyrx <theamit.969@gmail.com>
 pkgname=omarchy-styles
-pkgver=1.0.0
-pkgrel=1
-pkgdesc="Interactive TUI theme installer for omarchy themes"
+pkgver=1.1.0
+pkgrel=2
+pkgdesc="Interactive  theme installer for Omarchy"
 arch=('any')
-url="https://github.com/yourusername/omarchy-styles"
+url="https://github.com/vyrx-dev/omarchy-styles"
 license=('MIT')
-depends=('gum' 'jq' 'curl' 'bash')
-source=("omarchy-styles.sh")
+depends=('gum' 'jq' 'curl' 'chafa')
+source=("${pkgname}-${pkgver}.tar.gz::https://github.com/vyrx-dev/omarchy-styles/archive/v${pkgver}.tar.gz")
 sha256sums=('SKIP')
 
 package() {
