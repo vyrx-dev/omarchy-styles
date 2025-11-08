@@ -1,0 +1,27 @@
+# Binaries
+omarchy-styles
+*.exe
+*.dll
+*.so
+*.dylib
+# Test files
+*.test
+*.out
+coverage.txt
+# Build artifacts
+dist/
+bin/
+# Cache
+.cache/
+tmp/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+# OS
+.DS_Store
+Thumbs.db
+# Legacy
+legacy-omarchy-styles.sh
